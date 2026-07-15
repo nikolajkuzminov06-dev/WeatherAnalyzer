@@ -1,4 +1,4 @@
-import Src.CAPE, Src.humidity, Src.precipitation, Src.dewPoint
+import Src.CAPE, Src.humidity, Src.precipitation, Src.dewPoint, Src.windSpeed
 
 while True:
     print("Выберите пункт.")
@@ -6,6 +6,7 @@ while True:
     print("2. Влажность воздуха в процентах.")
     print("3. Осадки дождя в миллиметрах за 12 часов.")
     print("4. Точка росы в градусах цельсия.")
+    print("5. Скорость ветра в километрах в час")
     print("0. Выйти.")
 
     choice = int(input())
@@ -18,6 +19,8 @@ while True:
         Src.precipitation.precipitation_run()
     elif choice == 4:
         Src.dewPoint.dewpoint_run()
+    elif choice == 5:
+        Src.windSpeed.windSpeed_run()
     elif choice == 0:
         break
     else:

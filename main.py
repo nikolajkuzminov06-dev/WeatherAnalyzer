@@ -1,4 +1,4 @@
-import Src.CAPE, Src.humidity, Src.precipitation, Src.dewPoint, Src.windSpeed, Src.pressure, Src.temperature
+import Src.CAPE, Src.humidity, Src.precipitation, Src.dewPoint, Src.windSpeed, Src.pressure, Src.temperature, Src.altitude
 
 while True:
     try:
@@ -10,7 +10,8 @@ while True:
         print("5. Скорость ветра в километрах в час.")
         print("6. Давление в миллиметрах ртутного столба.")
         print("7. Температура в градусах цельсия.")
-        print('8. Откуда получать эти данные?')
+        print("8. Высота над уровнем моря в метрах")
+        print('9. Откуда получать эти данные?')
         print("0. Выйти.")
 
         choice = int(input())
@@ -30,8 +31,12 @@ while True:
         elif choice == 7:
             Src.temperature.temperature_run()
         elif choice == 8:
+            Src.altitude.altitude_run()
+        elif choice == 9:
             print("Советую сайт Windy.com.")
         elif choice == 0:
             break
+        else:
+            print("Неверный ввод!")
     except ValueError:
         print("Неверный ввод!")
